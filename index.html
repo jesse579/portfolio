@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jesse Njoroge Ngahu | ICT Professional & Software Developer</title>
+<meta name="description" content="Portfolio of Jesse Njoroge Ngahu, an ICT professional and software developer in Kenya building web, Python and data analytics solutions.">
+<meta property="og:title" content="Jesse Njoroge Ngahu | ICT Professional">
+<meta property="og:description" content="I build digital solutions through technology.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%233B82F6'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>JN</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#home" class="logo" aria-label="Home">JN</a>
+    <nav id="menu" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-act">
+      <button id="theme" class="icon-btn" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <a class="btn sm" href="assets/Jesse-Njoroge-CV.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+      <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <span class="status"><i></i><span id="availability">Available for internships &amp; freelance work</span></span>
+      <h1>Hi, I'm Jesse Njoroge.</h1>
+      <p class="headline">I Build Digital Solutions Through Technology.</p>
+      <p class="lead">I am an ICT professional with a Diploma in Information and Communication Technology and a passion for software development, data analytics, and innovative technology solutions. I enjoy transforming ideas into practical digital products that solve real-world problems.</p>
+      <div class="btns">
+        <a class="btn" href="#projects">Explore My Projects</a>
+        <a class="btn ghost" href="assets/Jesse-Njoroge-CV.pdf" download>Download My CV</a>
+      </div>
+      <div class="social">
+        <a href="https://github.com/jesse579" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/jesse-ngahu/" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:ngahujesse@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="photo"><span>JN</span><img src="images/profile.jpg" alt="Portrait of Jesse Njoroge Ngahu" onerror="this.remove()"></div>
+      <pre class="code" aria-hidden="true"><b>def</b> solve(problem):
+    idea = think(problem)
+    <b>return</b> build(idea)  <em># ship it</em></pre>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <div class="wrap">
+    <h2>A Little About Me</h2>
+    <div class="two">
+      <div class="reveal">
+        <p>I'm a Diploma graduate in Information and Communication Technology based in Kenya. I'm interested in building useful software applications, and I have working knowledge of Python programming. Web development and database management hold my attention, as do data analysis and business intelligence.</p>
+        <p>I'm passionate about learning emerging technologies, and I enjoy solving problems through technology. My goal is to grow into a well-rounded technology professional who delivers dependable, user-focused systems.</p>
+        <h3>My Approach</h3>
+        <p>I believe in continuous learning, practical experience, and teamwork. I start from what users actually need, then build solutions that address it.</p>
+      </div>
+      <div class="cards reveal">
+        <div class="card"><i class="fa-solid fa-graduation-cap"></i><h4>Education</h4><p>Diploma in ICT</p></div>
+        <div class="card"><i class="fa-solid fa-location-dot"></i><h4>Location</h4><p>Kenya</p></div>
+        <div class="card"><i class="fa-solid fa-code"></i><h4>Focus</h4><p>Software Development and Technology</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="sec alt">
+  <div class="wrap"><h2>Technical Skills</h2>
+  <p class="sub">Grouped by area. Set a level for each skill in <code>js/script.js</code> once you're ready to show one.</p>
+  <div id="skillGrid" class="grid3"></div></div>
+</section>
+
+<section id="projects" class="sec">
+  <div class="wrap"><h2>Projects</h2>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <div id="projectGrid" class="grid2"></div></div>
+</section>
+
+<section id="certificates" class="sec alt">
+  <div class="wrap"><h2>Education &amp; Certifications</h2>
+  <div class="edu reveal"><i class="fa-solid fa-graduation-cap"></i><div><h3>Diploma in Information and Communication Technology</h3><p>Kabete National Polytechnic · Graduated 15 May 2026</p></div></div>
+  <div id="certGrid" class="grid3"></div></div>
+</section>
+
+<section id="experience" class="sec">
+  <div class="wrap"><h2>Experience</h2>
+  <div id="timeline" class="timeline"></div></div>
+</section>
+
+<section id="interests" class="sec alt">
+  <div class="wrap"><h2>Professional Interests</h2>
+  <div id="interestGrid" class="grid4"></div></div>
+</section>
+
+<section id="contact" class="sec">
+  <div class="wrap two">
+    <div class="reveal">
+      <h2>Let's Build Something Together.</h2>
+      <p>I'm always interested in connecting with people, exploring opportunities, and working on projects that use technology to solve real-world problems.</p>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:ngahujesse@gmail.com">ngahujesse@gmail.com</a></li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+254705299563">0705299563</a></li>
+        <li><i class="fa-solid fa-location-dot"></i>Kenya</li>
+        <li><i class="fa-brands fa-linkedin-in"></i><a href="https://www.linkedin.com/in/jesse-ngahu/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><i class="fa-brands fa-github"></i><a href="[INSERT GITHUB PROFILE URL]" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <form id="form" class="reveal" novalidate>
+      <label>Full Name<input name="name" required autocomplete="name"></label>
+      <label>Email Address<input name="email" type="email" required autocomplete="email"></label>
+      <label>Subject<input name="subject" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn" type="submit">Send Message</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-in">
+    <div><strong>Jesse Njoroge Ngahu</strong><p>Building practical digital solutions with code and data.</p></div>
+    <nav aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    <div class="social">
+      <a href="https://github.com/jesse579" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/jesse-ngahu/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:ngahujesse@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Jesse Njoroge Ngahu. All rights reserved.</p>
+</footer>
+
+<a class="wa" href="https://wa.me/254705299563" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="top" class="top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/script.js"></script>
+</body>
+</html>
